@@ -1,0 +1,222 @@
+{
+  "dataRoles": [
+    {
+      "name": "category",
+      "kind": "Grouping",
+      "displayName": "مقدار (X)"
+    },
+    {
+      "name": "groupKey",
+      "kind": "Grouping",
+      "displayName": "کلید یکتا "
+    },
+    { "name": "measure", "kind": "Measure", "displayName": "تعداد (Y)" }
+  ],
+  "objects": {
+    "general": {
+      "displayName": "General",
+      "properties": {
+        "binCount": {
+          "displayName": "Number of Bins",
+          "type": { "numeric": true },
+          "suppressFormatPainterCopy": true
+        },
+
+        "underflowBin": {
+          "displayName": "Underflow Bin",
+          "type": { "numeric": true },
+          "suppressFormatPainterCopy": true
+        },
+        "overflowBin": {
+          "displayName": "Overflow Bin",
+          "type": { "numeric": true },
+          "suppressFormatPainterCopy": true
+        },
+        "binWidth": {
+          "displayName": "Bin Width",
+          "type": { "numeric": true },
+          "suppressFormatPainterCopy": true
+        },
+        "fillColor": {
+          "displayName": "Bar Color",
+          "type": { "fill": { "solid": { "color": true } } }
+        },
+        "applySettings": {
+          "displayName": "Apply Settings",
+          "type": { "bool": true }
+        }
+      }
+    },
+    "fontSettings": {
+      "displayName": "Font Settings",
+      "properties": {
+        "fontFamily": {
+          "displayName": "Font Family",
+          "type": {
+            "enumeration": [
+              { "value": "Arial", "displayName": "Arial" },
+              { "value": "Calibri", "displayName": "Calibri" },
+              { "value": "Tahoma", "displayName": "Tahoma" },
+              { "value": "Times New Roman", "displayName": "Times New Roman" },
+              { "value": "Verdana", "displayName": "Verdana" },
+              { "value": "Courier New", "displayName": "Courier New" }
+            ]
+          }
+        },
+        "fontSize": {
+          "displayName": "Font Size",
+          "type": { "numeric": true }
+        },
+        "fontColor": {
+          "displayName": "Font Color",
+          "type": { "fill": { "solid": { "color": true } } }
+        }
+      }
+    },
+
+    "axisSettingsX": {
+      "displayName": "X Axis Settings",
+      "properties": {
+        "xAxisTitle": {
+          "displayName": "X Axis Title",
+          "type": { "text": true }
+        },
+        "xAxisFontFamily": {
+          "displayName": "X Axis Font Family",
+          "type": {
+            "enumeration": [
+              { "value": "Arial", "displayName": "Arial" },
+              { "value": "Calibri", "displayName": "Calibri" },
+              { "value": "Tahoma", "displayName": "Tahoma" },
+              { "value": "Times New Roman", "displayName": "Times New Roman" },
+              { "value": "Verdana", "displayName": "Verdana" },
+              { "value": "Courier New", "displayName": "Courier New" }
+            ]
+          }
+        },
+        "xAxisFontSize": {
+          "displayName": "X Axis Font Size",
+          "type": { "numeric": true }
+        },
+        "xAxisFontColor": {
+          "displayName": "X Axis Font Color",
+          "type": { "fill": { "solid": { "color": true } } }
+        },
+        "xAxisDisplayUnits": {
+          "displayName": "Display Units",
+          "type": {
+            "enumeration": [
+              { "value": "none", "displayName": "None" },
+              { "value": "thousands", "displayName": "Thousands (K)" },
+              { "value": "millions", "displayName": "Millions (M)" },
+              { "value": "billions", "displayName": "Billions (B)" },
+              { "value": "auto", "displayName": "Auto" }
+            ]
+          }
+        },
+        "xAxisDecimalPlaces": {
+          "displayName": "Decimal places",
+          "type": { "numeric": true }
+        }
+      }
+    },
+    "axisSettingsY": {
+      "displayName": "Y Axis Settings",
+      "properties": {
+        "yAxisTitle": {
+          "displayName": "Y Axis Title",
+          "type": { "text": true }
+        },
+        "yAxisFontFamily": {
+          "displayName": "Y Axis Font Family",
+          "type": {
+            "enumeration": [
+              { "value": "Arial", "displayName": "Arial" },
+              { "value": "Calibri", "displayName": "Calibri" },
+              { "value": "Tahoma", "displayName": "Tahoma" },
+              { "value": "Times New Roman", "displayName": "Times New Roman" },
+              { "value": "Verdana", "displayName": "Verdana" },
+              { "value": "Courier New", "displayName": "Courier New" }
+            ]
+          }
+        },
+        "yAxisFontSize": {
+          "displayName": "Y Axis Font Size",
+          "type": { "numeric": true }
+        },
+        "yAxisFontColor": {
+          "displayName": "Y Axis Font Color",
+          "type": { "fill": { "solid": { "color": true } } }
+        },
+        "yAxisDisplayUnits": {
+          "displayName": "Display Units",
+          "type": {
+            "enumeration": [
+              { "value": "none", "displayName": "None" },
+              { "value": "thousands", "displayName": "Thousands (K)" },
+              { "value": "millions", "displayName": "Millions (M)" },
+              { "value": "billions", "displayName": "Billions (B)" },
+              { "value": "auto", "displayName": "Auto" }
+            ]
+          }
+        },
+        "yAxisDecimalPlaces": {
+          "displayName": "Decimal places",
+          "type": { "numeric": true }
+        }
+      }
+    },
+    "dataLabelSettings": {
+      "displayName": "Data Label Settings",
+      "properties": {
+        "dataLabelShow": {
+          "displayName": "Show Data Labels",
+          "type": { "bool": true }
+        },
+        "dataLabelFontFamily": {
+          "displayName": "Font Family",
+          "type": {
+            "enumeration": [
+              { "value": "Arial", "displayName": "Arial" },
+              { "value": "Calibri", "displayName": "Calibri" },
+              { "value": "Tahoma", "displayName": "Tahoma" },
+              { "value": "Times New Roman", "displayName": "Times New Roman" },
+              { "value": "Verdana", "displayName": "Verdana" },
+              { "value": "Courier New", "displayName": "Courier New" }
+            ]
+          }
+        },
+        "dataLabelFontSize": {
+          "displayName": "Font Size",
+          "type": { "numeric": true }
+        },
+        "dataLabelFontColor": {
+          "displayName": "Font Color",
+          "type": { "fill": { "solid": { "color": true } } }
+        }
+      }
+    }
+  },
+  "dataViewMappings": [
+    {
+      "categorical": {
+        "categories": {
+          "select": [
+            { "for": { "in": "category" } },
+            { "for": { "in": "groupKey" } }
+          ],
+          "dataReductionAlgorithm": { "window": { "count": 1000 } }
+        },
+        "values": {
+          "select": [{ "for": { "in": "measure" } }]
+        }
+      }
+    }
+  ],
+  "tooltips": {
+    "supportedTypes": {
+      "default": true
+    },
+    "roles": ["tooltips"]
+  }
+}

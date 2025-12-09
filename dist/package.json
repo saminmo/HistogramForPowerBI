@@ -1,0 +1,17 @@
+{
+    "version": "1.0.0",
+    "author": {"name":"samin mogharrebi","email":"samin.mogharreby@gmail.com"},
+    "resources": [
+        {
+            "resourceId": "rId0",
+            "sourceType": 5,
+            "file": "resources/histogram.pbiviz.json"
+        }
+    ],
+    "visual": {"name":"Histogram","displayName":"Histogram","guid":"histogram","visualClassName":"Visual","version":"1.0.0","description":"A custom histogram visual using D3","supportUrl":"https://example.com/support","gitHubUrl":""},
+    "metadata": {
+        "pbivizjson": {
+            "resourceId": "rId0"
+        }
+    }  
+}

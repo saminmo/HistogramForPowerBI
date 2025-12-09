@@ -1,0 +1,18 @@
+{"visual":{"name":"Histogram",
+"displayName":"Histogram",
+"guid":"histogram",
+"visualClassName":"Visual",
+"version":"1.0.0",
+"description":"A custom histogram visual using D3",
+"supportUrl":"https://example.com/support",
+"gitHubUrl":""},
+"apiVersion":"2.6.0",
+"author":
+{"name":"samin mogharrebi","email":"samin.mogharreby@gmail.com"},
+"assets":
+{"icon":"assets/histogram.png"},
+"externalJS":null,
+"style":"style/visual.less",
+"capabilities":"capabilities.json",
+"dependencies":null,
+"stringResources":[]}
